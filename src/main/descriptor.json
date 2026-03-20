@@ -1,0 +1,19 @@
+{
+  "dataProductDescriptor" : "1.0.0",
+  "info" : {
+    "fullyQualifiedName" : "urn:dpds:crifPlayground:dataproducts:micheleCastagnaProductAnag:1",
+    "domain" : "michelecastagnaRetail",
+    "name" : "micheleCastagnaProductAnag",
+    "displayName" : "Michele Castagna Product Anag",
+    "description" : "DAta Product thath manages product master data",
+    "version" : "1.0.0",
+    "owner" : {
+      "id" : "m.castagna@crif.com",
+      "name" : "Michele Castagna"
+    }
+  },
+  "interfaceComponents" : {
+    "inputPorts" : [ ],
+    "outputPorts" : [ ]
+  }
+}
