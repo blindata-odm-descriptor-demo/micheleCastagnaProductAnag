@@ -5,7 +5,7 @@
     "domain" : "michelecastagnaRetail",
     "name" : "micheleCastagnaProductAnag",
     "displayName" : "Michele Castagna Product Anag",
-    "description" : "DAta Product thath manages product master data",
+    "description" : "Data Product thath manages product master data",
     "version" : "1.0.2",
     "owner" : {
       "id" : "m.castagna@crif.com",
